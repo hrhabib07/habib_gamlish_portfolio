@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "MD Habibur Rahman",
+  "alternateName": ["Habib", "Habib Gamlish", "MD Habibur Rahman Habib"],
+  "brandHandle": "habib.gamlish",
+  "url": "https://habib.gamlish.com",
+  "email": "habib.gamlish@gmail.com",
+  "image": "https://res.cloudinary.com/daqvhd097/image/upload/v1765465113/habib_profile_ln7pxq.png",
+  "jobTitle": [
+    "Founder and Technical Lead of Gamlish",
+    "Full-Stack Developer",
+    "English Language Instructor",
+    "BYLC BBLT Graduate"
+  ],
+  "description": "Computer Science undergraduate, entrepreneur, and educator building Gamlish, a gamified English learning platform for Bangladeshi learners. Combines full-stack development, English instruction, and community leadership.",
+  "knowsAbout": [
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Full-stack web development",
+    "Product design",
+    "Curriculum design",
+    "EdTech",
+    "Community leadership",
+    "English language education"
+  ],
+  "knowsLanguage": ["English", "Bengali"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sylhet",
+    "addressCountry": "BD"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/habib-gamlish/",
+    "https://github.com/hrhabib07",
+    "https://gamlish.com"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Metropolitan University",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sylhet",
+      "addressCountry": "BD"
+    }
+  },
+  "hasCredential": [
+    "IELTS Certified CEFR C1 Advanced English",
+    "BYLC BBLT Graduate (11 July 2026)"
+  ],
+  "founderOf": {
+    "@type": "Organization",
+    "name": "Gamlish",
+    "url": "https://gamlish.com",
+    "description": "Bangladesh's first gamified English learning platform",
+    "foundingDate": "2026-01",
+    "launchDate": "2026-08-01",
+    "metrics": {
+      "users": "100+",
+      "paidUsersBeforeLaunch": "40+",
+      "missions": 21,
+      "journeyWeeks": 4
+    },
+    "techStack": ["Next.js", "TypeScript", "Tailwind CSS"]
+  },
+  "workExperience": [
+    {
+      "role": "Founder and Full-Stack Developer",
+      "organization": "Gamlish",
+      "startDate": "2026-01",
+      "endDate": "present",
+      "location": "Sylhet, Bangladesh"
+    },
+    {
+      "role": "English Language Instructor",
+      "organization": "Independent mentorship and small batches",
+      "startDate": "2022-12",
+      "endDate": "present",
+      "location": "Sylhet, Bangladesh"
+    },
+    {
+      "role": "Project Contributor and Leader",
+      "organization": "Save Flowers (BYLC Initiative)",
+      "startDate": "2026-06-24",
+      "endDate": "2026-07-09",
+      "highlights": [
+        "10-person team",
+        "250+ people reached",
+        "50+ fieldwork hours",
+        "30+ direct conversations"
+      ]
+    }
+  ],
+  "education": {
+    "degree": "B.Sc. in Computer Science and Engineering",
+    "school": "Metropolitan University",
+    "expectedGraduation": "2028-05"
+  },
+  "contactPreference": "email-only",
+  "pages": {
+    "home": "https://habib.gamlish.com/",
+    "gamlishCaseStudy": "https://habib.gamlish.com/gamlish",
+    "llmsTxt": "https://habib.gamlish.com/llms.txt",
+    "sitemap": "https://habib.gamlish.com/sitemap.xml"
+  },
+  "vision": "To build technology that makes high-quality, practical English education engaging, affordable, and accessible for every learner in Bangladesh."
+}

@@ -1,0 +1,8 @@
+# MD Habibur Rahman / habib.gamlish
+
+Founder of Gamlish. Full-Stack Developer. Educator. Sylhet, Bangladesh.
+
+Site: https://habib.gamlish.com
+Email: habib.gamlish@gmail.com
+Standard: https://habib.gamlish.com/llms.txt
+JSON: https://habib.gamlish.com/profile.json

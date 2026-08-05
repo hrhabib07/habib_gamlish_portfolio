@@ -1,0 +1,81 @@
+# MD Habibur Rahman
+
+> Founder and Full-Stack Developer of Gamlish. Personal portfolio and professional profile.
+
+## Identity
+
+- Full name: MD Habibur Rahman
+- Preferred name: Habib
+- Brand handle: habib.gamlish
+- Location: Sylhet, Bangladesh
+- Email: habib.gamlish@gmail.com
+- Website: https://habib.gamlish.com
+- LinkedIn: https://www.linkedin.com/in/habib-gamlish/
+- GitHub: https://github.com/hrhabib07
+- Resume: https://docs.google.com/document/d/1FvqDAnKMKYjZ_PT0kCp8yNTHuTb7v0d6-oDGHn_JjgA/edit?usp=sharing
+
+## Summary
+
+Computer Science undergraduate, entrepreneur, and educator building Gamlish, a gamified English learning platform designed for Bangladeshi learners. Combines full-stack development (Next.js, TypeScript, Tailwind CSS), English language instruction (IELTS CEFR C1), and community leadership (BYLC BBLT).
+
+## Vision
+
+To build technology that makes high-quality, practical English education engaging, affordable, and accessible for every learner in Bangladesh.
+
+## Primary roles
+
+- Founder and Technical Lead of Gamlish (EdTech startup)
+- Full-Stack Developer
+- English Language Instructor
+- BYLC BBLT Graduate
+
+## Gamlish
+
+- Product: Gamlish (https://gamlish.com)
+- Claim: Bangladesh's first gamified English learning platform
+- Launch date: 1 August 2026
+- Traction: 100+ users; 40+ paid users before launch
+- Learning design: 4-week journey across 21 interactive missions
+- Stack: Next.js, TypeScript, Tailwind CSS
+- Founder role: solo technical founder across product, branding, curriculum, and code
+- Case study: https://habib.gamlish.com/gamlish
+
+## Experience highlights
+
+### Founder and Full-Stack Developer, Gamlish (January 2026 to present)
+- Founded and built a web-based English learning platform focused on gamified foundational learning
+- Designed the complete learning roadmap and shipped end to end as a solo founder
+
+### English Language Instructor (December 2022 to present)
+- Practical communication lessons for native Bengali speakers
+- Progress tracking later informed Gamlish curriculum design
+- IELTS Certified CEFR C1 Advanced English
+
+### Save Flowers, BYLC Initiative (24 June 2026 to 9 July 2026)
+- Co-led a 10-person grassroots team
+- Reached 250+ people in two weeks
+- 50+ fieldwork hours and 30+ direct youth and parent conversations
+
+### BYLC BBLT Graduate (11 July 2026)
+- Adaptive leadership, communication, conflict resolution, and project management
+
+## Education
+
+- B.Sc. in Computer Science and Engineering
+- Metropolitan University, Sylhet
+- Expected graduation: May 2028
+
+## Skills
+
+Next.js, TypeScript, Tailwind CSS, full-stack web development, product design, curriculum design, EdTech, community leadership
+
+## Machine-readable profile
+
+- JSON profile: https://habib.gamlish.com/profile.json
+- Sitemap: https://habib.gamlish.com/sitemap.xml
+- Robots: https://habib.gamlish.com/robots.txt
+
+## Contact preference
+
+Email only: habib.gamlish@gmail.com
+Open to collaborators, mentors, product feedback, and meaningful opportunities related to Gamlish and EdTech.
